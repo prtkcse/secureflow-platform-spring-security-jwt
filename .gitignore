@@ -1,0 +1,41 @@
+
+# Maven
+target/
+**/target/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment configuration
+.env
+.env.*
+!.env.example
+
+# Sensitive configuration
+**/application-local.properties
+**/application-secret.properties
+
+# Security keys
+scripts/keys/*.pem
+scripts/keys/*.key
+scripts/keys/private/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Local database files
+*.sql.bak
